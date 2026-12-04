@@ -2,6 +2,8 @@
 $opciones = [
     ['enlace' => 'index.php?c=ambiente&a=listar', 'nombre' => 'Ambientes', 'texto' => 'Crear y editar los salones (ej. 4111).'],
     ['enlace' => 'index.php?c=formacion&a=listar', 'nombre' => 'Formación (CSV)', 'texto' => 'Cargar las fichas y programa desde el archivo CSV.'],
+    ['enlace' => 'index.php?c=usuario&a=listar', 'nombre' => 'Usuarios', 'texto' => 'Crear aprendices y coordinadores.'],
+    ['enlace' => 'index.php?c=beneficio&a=listar', 'nombre' => 'Beneficios', 'texto' => 'Crear beneficios con sus cupos, valor y fechas.'],
 ];
 ?>
 

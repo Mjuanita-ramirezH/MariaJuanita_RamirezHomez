@@ -11,6 +11,8 @@ $controladores = [
     'panel'     => 'PanelController',
     'ambiente'  => 'AmbienteController',
     'formacion' => 'FormacionController',
+    'usuario'   => 'UsuarioController',
+    'beneficio' => 'BeneficioController',
 ];
 
 $c = $_GET['c'] ?? 'inicio';

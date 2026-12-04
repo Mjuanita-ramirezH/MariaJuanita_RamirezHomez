@@ -8,6 +8,8 @@ $pestanas = [
     'index.php?c=panel' => 'Inicio',
     'index.php?c=ambiente&a=listar' => 'Ambientes',
     'index.php?c=formacion&a=listar' => 'Formación (CSV)',
+    'index.php?c=usuario&a=listar' => 'Usuarios',
+    'index.php?c=beneficio&a=listar' => 'Beneficios',
 ];
 ?>
 <!DOCTYPE html>

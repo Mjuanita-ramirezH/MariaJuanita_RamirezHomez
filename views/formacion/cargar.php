@@ -16,10 +16,16 @@ $hayFichas = !empty($fichas);
         id_nivel_forma: 1 = Técnico, 2 = Tecnólogo · jornada_forma: Mañana, Tarde, Noche o Mixta ·
         id_ambiente: debe estar creado en <a href="index.php?c=ambiente&a=listar">Ambientes</a>.
     </p>
-    <div class="campo">
-        <label for="archivo">Archivo .csv</label>
+
+    <label for="archivo" class="subir-archivo">
+        <span class="subir-archivo__icono">⬆</span>
+        <span>
+            <strong>Seleccionar archivo .csv</strong>
+            <small id="nombreArchivo">Ningún archivo seleccionado</small>
+        </span>
         <input type="file" id="archivo" name="archivo" accept=".csv" required>
-    </div>
+    </label>
+
     <div class="acciones">
         <button type="submit" class="boton">Cargar archivo</button>
     </div>

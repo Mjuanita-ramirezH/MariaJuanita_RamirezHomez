@@ -88,3 +88,13 @@ td { padding: 12px 10px; border-top: 1px solid #E7EDF3; }
 .filtros .acciones { margin-top: 0; }
 .texto-error { color: var(--rojo); }
 .espacio-arriba { margin-top: 16px; }
+
+/* Botón para subir archivos */
+.subir-archivo { display: flex; align-items: center; gap: 16px; padding: 22px; border: 2px dashed #9DB4EA; background: #F4F7FE; border-radius: 18px; cursor: pointer; margin-top: 8px; transition: background .2s, border-color .2s; }
+.subir-archivo:hover { background: var(--cielo); border-color: var(--azul); }
+.subir-archivo input { display: none; }
+.subir-archivo strong { display: block; color: #1B43A8; }
+.subir-archivo small { color: var(--suave); }
+.subir-archivo__icono { width: 48px; height: 48px; border-radius: 14px; background: var(--cielo); color: var(--azul); display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700; }
+.subir-archivo--listo { border-style: solid; border-color: var(--verde); background: var(--menta); }
+.subir-archivo--listo small { color: var(--verde-oscuro); font-weight: 600; }

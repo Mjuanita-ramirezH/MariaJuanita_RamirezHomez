@@ -42,6 +42,15 @@ class FormacionController extends Controller
         $archivo = fopen($_FILES['archivo']['tmp_name'], 'r');
 
         // Excel en español guarda con punto y coma; se acepta ese separador o la coma
+        // Si Excel guardó el archivo en ANSI se pasa a UTF-8 para no dañar la ñ y las tildes
+        $contenido = file_get_contents($_FILES['archivo']['tmp_name']);
+        if (!mb_check_encoding($contenido, 'UTF-8')) {
+            fclose($archivo);
+            $archivo = fopen('php://temp', 'r+');
+            fwrite($archivo, mb_convert_encoding($contenido, 'UTF-8', 'Windows-1252'));
+            rewind($archivo);
+        }
+
         $primeraLinea = fgets($archivo);
         $separador = substr_count($primeraLinea, ';') > substr_count($primeraLinea, ',') ? ';' : ',';
         $primeraLinea = preg_replace('/^\xEF\xBB\xBF/', '', $primeraLinea);
