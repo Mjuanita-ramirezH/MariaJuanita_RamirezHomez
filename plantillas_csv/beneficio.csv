@@ -1,0 +1,11 @@
+﻿id_benef,beneficio,estado_benef,cupos_benef,valor_benf,condiciones,fecha_inicio,fecha_fin
+1,Auxilio de transporte,1,50,150000,"Copia del documento, recibo de servicios públicos",2026-12-01,2026-12-31
+2,Apoyo de alimentación,1,30,200000,"Copia del documento, certificado de estrato",2026-12-01,2026-12-31
+3,Kit tecnológico,1,20,2500000,"Copia del documento, carta de motivación",2026-12-01,2026-12-20
+4,Auxilio de conectividad,1,40,80000,"Copia del documento, factura de internet",2026-12-05,2027-01-15
+5,Apoyo de sostenimiento,2,25,450000,"Copia del documento, certificado de ingresos",2026-11-01,2026-11-30
+6,Bono de útiles,1,60,120000,"Copia del documento, lista de materiales",2026-12-01,2026-12-31
+7,Auxilio de vivienda,2,10,300000,"Copia del documento, contrato de arriendo",2026-10-01,2026-10-31
+8,Apoyo para eventos deportivos,1,15,100000,"Copia del documento, carta del instructor",2026-12-01,2027-02-28
+9,Monitoría académica,1,12,350000,"Copia del documento, certificado de notas",2026-12-10,2027-01-31
+10,Apoyo para salidas pedagógicas,1,35,90000,"Copia del documento, autorización firmada",2026-12-01,2026-12-15

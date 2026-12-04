@@ -10,6 +10,8 @@ $pestanas = [
     'index.php?c=formacion&a=listar' => 'Formación (CSV)',
     'index.php?c=usuario&a=listar' => 'Usuarios',
     'index.php?c=beneficio&a=listar' => 'Beneficios',
+    'index.php?c=postulacion&a=listar' => 'Postulaciones',
+    'index.php?c=asignacion&a=listar' => 'Asignaciones',
 ];
 ?>
 <!DOCTYPE html>

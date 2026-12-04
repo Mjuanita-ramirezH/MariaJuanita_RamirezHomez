@@ -7,14 +7,16 @@ require_once __DIR__ . '/controllers/Controller.php';
 
 // Solo se pueden cargar los controladores de esta lista
 $controladores = [
-    'inicio'    => 'InicioController',
-    'auth'      => 'AuthController',
-    'panel'     => 'PanelController',
-    'ambiente'  => 'AmbienteController',
-    'formacion' => 'FormacionController',
-    'usuario'   => 'UsuarioController',
-    'beneficio' => 'BeneficioController',
-    'solicitud' => 'SolicitudController',
+    'inicio'      => 'InicioController',
+    'auth'        => 'AuthController',
+    'panel'       => 'PanelController',
+    'ambiente'    => 'AmbienteController',
+    'formacion'   => 'FormacionController',
+    'usuario'     => 'UsuarioController',
+    'beneficio'   => 'BeneficioController',
+    'solicitud'   => 'SolicitudController',
+    'postulacion' => 'PostulacionController',
+    'asignacion'  => 'AsignacionController',
 ];
 
 $c = $_GET['c'] ?? 'inicio';

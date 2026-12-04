@@ -1,3 +1,4 @@
 # Los PDF que suben los aprendices no se guardan en GitHub
 uploads/*
 !uploads/.gitkeep
+!uploads/.htaccess

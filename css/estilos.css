@@ -129,3 +129,17 @@ td { padding: 12px 10px; border-top: 1px solid #E7EDF3; }
 .radicado__abajo p { margin: 4px 0 0; }
 .radicado__numero { font-size: 44px; font-weight: 800; color: #1B43A8; margin: 0 0 16px !important; }
 .chip--pendiente { background: #FFF1D6; color: #7A4E00; }
+
+/* Estados y revisión de postulaciones */
+.chip--aprobada, .chip--activa { background: var(--menta); color: var(--verde-oscuro); }
+.chip--rechazada { background: var(--rojo-fondo); color: var(--rojo); }
+.chip--anulada, .chip--finalizada { background: #ECEFF3; color: #3E4859; }
+.validaciones { list-style: none; padding: 0; margin: 0; }
+.validaciones li { padding: 6px 0; }
+.validaciones span { display: inline-flex; width: 22px; height: 22px; border-radius: 50%; align-items: center; justify-content: center; color: #fff; font-weight: 700; margin-right: 6px; }
+.valida--si span { background: var(--verde); }
+.valida--no span { background: var(--rojo); }
+.valida--no { color: var(--rojo); font-weight: 600; }
+.aviso { background: #FFF1D6; color: #7A4E00; border-radius: 12px; padding: 10px 12px; font-size: 14px; }
+.dos-columnas h2 { font-size: 18px; margin: 18px 0 10px; }
+.dos-columnas h2:first-child { margin-top: 0; }

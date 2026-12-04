@@ -56,6 +56,16 @@ class Beneficio
         return false;
     }
 
+    public function buscarConCupos($id)
+    {
+        foreach ($this->listar() as $beneficio) {
+            if ((string) $beneficio['id_benef'] === (string) $id) {
+                return $beneficio;
+            }
+        }
+        return false;
+    }
+
     public function buscar($id)
     {
         $consulta = $this->db->prepare("SELECT * FROM beneficio WHERE id_benef = :id");

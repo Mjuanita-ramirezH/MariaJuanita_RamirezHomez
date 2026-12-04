@@ -4,6 +4,8 @@ $opciones = [
     ['enlace' => 'index.php?c=formacion&a=listar', 'nombre' => 'Formación (CSV)', 'texto' => 'Cargar las fichas y programa desde el archivo CSV.'],
     ['enlace' => 'index.php?c=usuario&a=listar', 'nombre' => 'Usuarios', 'texto' => 'Crear aprendices y coordinadores.'],
     ['enlace' => 'index.php?c=beneficio&a=listar', 'nombre' => 'Beneficios', 'texto' => 'Crear beneficios con sus cupos, valor y fechas.'],
+    ['enlace' => 'index.php?c=postulacion&a=listar', 'nombre' => 'Postulaciones', 'texto' => 'Revisar, aprobar o rechazar las postulaciones.'],
+    ['enlace' => 'index.php?c=asignacion&a=listar', 'nombre' => 'Asignaciones', 'texto' => 'Beneficios entregados y registro de devoluciones.'],
 ];
 ?>
 

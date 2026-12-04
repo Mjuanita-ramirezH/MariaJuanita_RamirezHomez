@@ -1,0 +1,11 @@
+﻿documento,id_tipo_documento,nombres_aprendiz,correo_apre,tel_apre,id_rol,estado_apre,ficha,contrasena
+1104939201,1,Juan Pérez Gómez,juan.perez@gmail.com,3001234501,2,1,2560012,
+1104939202,1,María López Díaz,maria.lopez@gmail.com,3001234502,2,1,2560012,
+1104939203,2,Carlos Ruiz Mora,carlos.ruiz@gmail.com,3001234503,2,1,2560013,
+1104939204,1,Ana Gómez Rojas,ana.gomez@gmail.com,3001234504,2,1,2560014,
+1104939205,1,Luis Torres Vargas,luis.torres@gmail.com,3001234505,2,1,2560015,
+1104939206,2,Laura Martínez Silva,laura.martinez@gmail.com,3001234506,2,1,2560016,
+1104939207,1,Andrés Castro Ríos,andres.castro@gmail.com,3001234507,2,1,2560017,
+1104939208,1,Sofía Herrera León,sofia.herrera@gmail.com,3001234508,2,1,2560018,
+1104939209,3,Diego Ramírez Cruz,diego.ramirez@gmail.com,3001234509,2,2,2560019,
+1000000001,1,Coordinador Bienestar,bienestar@sena.edu.co,3000000000,1,,,$2y$10$UOyTPlStw5IXzVwyIiw3EuWNRDzsQw0jpizujRabsRqUTnt18BsNi
