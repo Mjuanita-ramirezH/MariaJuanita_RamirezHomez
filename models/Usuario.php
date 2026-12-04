@@ -19,6 +19,18 @@ class Usuario
         return $consulta->fetch();
     }
 
+    public function buscarAprendiz($documento)
+    {
+        $sql = "SELECT u.documento, u.nombres_aprendiz, u.ficha, e.nombre AS estado
+                FROM usuario u
+                INNER JOIN rol r ON r.id_rol = u.id_rol
+                LEFT JOIN estado_aprendiz e ON e.id_estado_apre = u.estado_apre
+                WHERE u.documento = :documento AND r.nombre = 'Aprendiz'";
+        $consulta = $this->db->prepare($sql);
+        $consulta->execute([':documento' => $documento]);
+        return $consulta->fetch();
+    }
+
     public function listar($idRol = null, $buscar = '')
     {
         $sql = "SELECT u.documento, u.nombres_aprendiz, u.correo_apre, u.tel_apre, u.ficha,

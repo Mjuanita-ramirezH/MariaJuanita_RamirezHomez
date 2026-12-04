@@ -25,6 +25,37 @@ class Beneficio
         return $this->db->query($sql)->fetchAll();
     }
 
+    public function listarVisibles()
+    {
+        // Abierto, con la fecha de hoy entre sus fechas y con cupos libres
+        $sql = "SELECT * FROM (
+                    SELECT b.id_benef, b.beneficio, b.cupos_benef, b.valor_benf, b.condiciones, b.fecha_inicio, b.fecha_fin,
+                           b.cupos_benef - (
+                               SELECT COUNT(*)
+                               FROM asignacion a
+                               INNER JOIN postulacion p ON p.id_postulacion = a.id_postulacion
+                               INNER JOIN estado_asignacion ea ON ea.id_estado_asignacion = a.id_estado_asignacion
+                               WHERE p.id_benef = b.id_benef AND ea.nombre = 'Activa'
+                           ) AS cupos_libres
+                    FROM beneficio b
+                    INNER JOIN estado_beneficio e ON e.id_estado_benef = b.estado_benef
+                    WHERE e.nombre = 'Abierto' AND CURDATE() BETWEEN b.fecha_inicio AND b.fecha_fin
+                ) AS visibles
+                WHERE cupos_libres > 0
+                ORDER BY fecha_fin";
+        return $this->db->query($sql)->fetchAll();
+    }
+
+    public function buscarVisible($id)
+    {
+        foreach ($this->listarVisibles() as $beneficio) {
+            if ((string) $beneficio['id_benef'] === (string) $id) {
+                return $beneficio;
+            }
+        }
+        return false;
+    }
+
     public function buscar($id)
     {
         $consulta = $this->db->prepare("SELECT * FROM beneficio WHERE id_benef = :id");

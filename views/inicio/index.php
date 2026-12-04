@@ -1,3 +1,14 @@
+<?php
+$hayBeneficios = !empty($beneficios);
+
+foreach ($beneficios as $i => $b) {
+    $beneficios[$i]['nombre'] = htmlspecialchars($b['beneficio']);
+    $beneficios[$i]['condiciones'] = htmlspecialchars($b['condiciones'] ?? 'Sin condiciones adicionales');
+    $beneficios[$i]['valor'] = '$' . number_format($b['valor_benf'], 0, ',', '.');
+    $beneficios[$i]['cierre'] = date('d/m/Y', strtotime($b['fecha_fin']));
+}
+?>
+
 <section class="hero">
     <div>
         <p class="hero__etiqueta">Convocatoria abierta</p>
@@ -13,4 +24,25 @@
 </section>
 
 <h2>Beneficios abiertos</h2>
-<p class="texto-suave">Aquí aparecerán los beneficios abiertos para postularse.</p>
+
+<?php if (!$hayBeneficios): ?>
+    <p class="texto-suave">En este momento no hay beneficios abiertos.</p>
+<?php else: ?>
+    <div class="tiquetes">
+        <?php foreach ($beneficios as $b): ?>
+            <article class="tiquete">
+                <div class="tiquete__talon">
+                    <strong><?= $b['cupos_libres'] ?></strong>
+                    <small>cupos de <?= $b['cupos_benef'] ?></small>
+                </div>
+                <div class="tiquete__cuerpo">
+                    <h3><?= $b['nombre'] ?></h3>
+                    <p class="tiquete__valor"><?= $b['valor'] ?></p>
+                    <p><strong>Condiciones:</strong> <?= $b['condiciones'] ?></p>
+                    <p class="texto-suave">Abierto hasta el <?= $b['cierre'] ?></p>
+                    <a href="index.php?c=solicitud&a=registrar&id=<?= $b['id_benef'] ?>" class="boton">Postularme →</a>
+                </div>
+            </article>
+        <?php endforeach; ?>
+    </div>
+<?php endif; ?>

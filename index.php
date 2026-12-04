@@ -1,5 +1,6 @@
 <?php
 session_start();
+date_default_timezone_set('America/Bogota');
 
 require_once __DIR__ . '/config/database.php';
 require_once __DIR__ . '/controllers/Controller.php';
@@ -13,6 +14,7 @@ $controladores = [
     'formacion' => 'FormacionController',
     'usuario'   => 'UsuarioController',
     'beneficio' => 'BeneficioController',
+    'solicitud' => 'SolicitudController',
 ];
 
 $c = $_GET['c'] ?? 'inicio';
