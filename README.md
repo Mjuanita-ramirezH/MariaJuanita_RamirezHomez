@@ -7,4 +7,3 @@ Proyecto en PHP nativo con arquitectura MVC y MySQL (PDO).
 - `models/` modelos (consultas a la base de datos)
 - `views/` vistas
 - `database/` scripts SQL
-# MariaJuanita_RamirezHomez

@@ -1,11 +1,11 @@
 -- =============================================================
 -- Sistema de Gestión de Beneficios SENA - Bienestar al Aprendiz
--- Base de datos: programas_sena  (Etapa 2)
+-- Base de datos: programa_sena  (Etapa 2)
 -- =============================================================
 
-DROP DATABASE IF EXISTS programas_sena;
-CREATE DATABASE programas_sena CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE programas_sena;
+DROP DATABASE IF EXISTS programa_sena;
+CREATE DATABASE programa_sena CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE programa_sena;
 
 -- 1. Roles: Coordinador, Aprendiz
 CREATE TABLE rol (

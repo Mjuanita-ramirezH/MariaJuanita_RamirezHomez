@@ -6,7 +6,11 @@ require_once __DIR__ . '/controllers/Controller.php';
 
 // Solo se pueden cargar los controladores de esta lista
 $controladores = [
-    'inicio' => 'InicioController',
+    'inicio'    => 'InicioController',
+    'auth'      => 'AuthController',
+    'panel'     => 'PanelController',
+    'ambiente'  => 'AmbienteController',
+    'formacion' => 'FormacionController',
 ];
 
 $c = $_GET['c'] ?? 'inicio';

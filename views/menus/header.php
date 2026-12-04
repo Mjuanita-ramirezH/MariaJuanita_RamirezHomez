@@ -5,7 +5,9 @@ $mensaje = $_SESSION['mensaje'] ?? null;
 unset($_SESSION['mensaje']);
 
 $pestanas = [
-
+    'index.php?c=panel' => 'Inicio',
+    'index.php?c=ambiente&a=listar' => 'Ambientes',
+    'index.php?c=formacion&a=listar' => 'Formación (CSV)',
 ];
 ?>
 <!DOCTYPE html>
